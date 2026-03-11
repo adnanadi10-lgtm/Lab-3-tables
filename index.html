@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Adnan's Course Homepage</title>
+  <style>
+    .skip-link {
+      position: absolute;
+      left: -999px;
+    }
+
+    .skip-link:focus {
+      left: 10px;
+      top: 10px;
+      background: yellow;
+      padding: 8px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <h1>Adnan's Course Homepage</h1>
+    <p>Learning web design step by step with HTML, CSS, and JavaScript</p>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content">
+
+    <section>
+      <h2>About Me</h2>
+      <p>
+        My name is Adnan. I am a university student interested in programming and cybersecurity.
+        My goal in this course is to learn how to build clean and professional websites.
+      </p>
+    </section>
+
+    <section>
+      <h2>Photo</h2>
+      <img src="Windows.jpg" alt="Windows XP logo" width="300">    </section>
+      <section>
+      <h2>Personal Skills</h2>
+
+      <table border="1">
+        <caption>Personal Skills</caption>
+
+        <thead>
+          <tr>
+            <th scope="col" colspan="2">Programming</th>
+            <th scope="col">Other</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <th scope="row" rowspan="3">Languages</th>
+            <td>JavaScript</td>
+            <td>Git</td>
+          </tr>
+
+          <tr>
+            <td>C/C++</td>
+            <td>-</td>
+          </tr>
+
+          <tr>
+            <td>Java</td>
+            <td>-</td>
+          </tr>
+
+          <tr>
+            <th scope="row" rowspan="3">Design</th>
+            <td colspan="2">Figma</td>
+          </tr>
+
+          <tr>
+            <td colspan="2">Photoshop</td>
+          </tr>
+
+          <tr>
+            <td colspan="2">UI/UX</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Other</th>
+            <td colspan="2">Git</td>
+          </tr>
+        </tbody>
+
+      </table>
+
+    </section>
+    <section>
+      <h2>Personal Projects Portfolio</h2>
+
+      <table border="1">
+        <caption>My Projects Portfolio</caption>
+
+        <thead>
+          <tr>
+            <th scope="col">Project Name</th>
+            <th scope="col">Description</th>
+            <th scope="col">Technologies</th>
+            <th scope="col">Difficulty</th>
+            <th scope="col">Link</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <th scope="row">Biogas Energy System</th>
+            <td>Project that converts food waste into methane gas to generate electricity.</td>
+
+            <td>
+              <ul>
+                <li>Arduino</li>
+                <li>C++</li>
+                <li>Electronics</li>
+              </ul>
+            </td>
+
+            <td>
+              <select>
+                <option>Low</option>
+                <option selected>Medium</option>
+                <option>High</option>
+              </select>
+            </td>
+
+            <td>
+              <a href="https://github.com">Project Link</a>
+            </td>
+          </tr>
+
+          <tr>
+            <th scope="row">FocusFlight</th>
+            <td>A productivity app that gamifies study sessions like a flight journey.</td>
+
+            <td>
+              <ul>
+                <li>Python</li>
+                <li>GUI</li>
+              </ul>
+            </td>
+
+            <td>
+              <select>
+                <option>Low</option>
+                <option>Medium</option>
+                <option selected>High</option>
+              </select>
+            </td>
+
+            <td>
+              <a href="https://github.com">Project Link</a>
+            </td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>Adnan · Web Design 2026 · Semester 2</p>
+  </footer>
+
+</body>
+</html>
